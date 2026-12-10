@@ -1,0 +1,484 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta
+      name="description"
+      content="Kebijakan privasi Virtual Lab Game: data akun, laporan, progres, penyimpanan lokal, dan cara meminta penghapusan data."
+    />
+    <title>Kebijakan Privasi — Virtual Lab Game</title>
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%232a9d8a' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 3h12M10 3v5L4 19a2 2 0 0 0 1.7 3h12.6A2 2 0 0 0 20 19L14 8V3'/%3E%3Cpath d='M8.5 14h7'/%3E%3C/svg%3E"
+    />
+    <style>
+      :root {
+        --surface: #121f2b;
+        --surface-raised: #1b2c3b;
+        --surface-border: #2f4659;
+        --text: #eef4f7;
+        --muted: #a9bccb;
+        --accent: #35b8a2;
+        --accent-strong: #5bcdbb;
+        --focus: #f4c95d;
+        --info: #a9d8f5;
+        --warning: #f4c95d;
+        --max-width: 760px;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      html {
+        background: #0c1a24;
+      }
+
+      body {
+        margin: 0;
+        min-height: 100vh;
+        background:
+          radial-gradient(circle at 85% 0%, rgba(53, 184, 162, 0.16), transparent 34rem),
+          #0c1a24;
+        color: var(--text);
+        font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+        font-size: 16px;
+        line-height: 1.65;
+        -webkit-text-size-adjust: 100%;
+      }
+
+      a {
+        color: var(--info);
+        text-underline-offset: 3px;
+      }
+
+      a:hover {
+        color: #d6ecff;
+      }
+
+      a:focus-visible,
+      .skip-link:focus {
+        outline: 3px solid var(--focus);
+        outline-offset: 3px;
+        border-radius: 3px;
+      }
+
+      .skip-link {
+        position: absolute;
+        left: -9999px;
+        top: 12px;
+        z-index: 10;
+        padding: 10px 14px;
+        background: var(--focus);
+        color: #1b2533;
+        font-weight: 700;
+        text-decoration: none;
+        border-radius: 8px;
+      }
+
+      .skip-link:focus {
+        left: 12px;
+      }
+
+      .site-header {
+        max-width: var(--max-width);
+        margin: 0 auto;
+        padding: 24px 16px 0;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        gap: 12px 24px;
+      }
+
+      .brand {
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+        color: var(--text);
+        font-weight: 700;
+        letter-spacing: 0.02em;
+        text-decoration: none;
+      }
+
+      .brand:hover {
+        color: #ffffff;
+      }
+
+      .brand svg {
+        width: 28px;
+        height: 28px;
+        color: var(--accent);
+        flex: none;
+      }
+
+      .back-link {
+        font-size: 14px;
+      }
+
+      .page {
+        max-width: var(--max-width);
+        margin: 0 auto;
+        padding: 40px 16px 64px;
+      }
+
+      .eyebrow {
+        margin: 0 0 8px;
+        color: var(--accent-strong);
+        font-size: 12px;
+        font-weight: 700;
+        letter-spacing: 0.14em;
+        text-transform: uppercase;
+      }
+
+      h1 {
+        margin: 0 0 12px;
+        font-size: clamp(30px, 5vw, 42px);
+        line-height: 1.15;
+        letter-spacing: -0.02em;
+        text-wrap: balance;
+      }
+
+      .meta {
+        margin: 0 0 28px;
+        color: var(--muted);
+        font-size: 14px;
+      }
+
+      .summary {
+        margin: 0 0 36px;
+        padding: 16px 18px;
+        background: var(--surface-raised);
+        border: 1px solid var(--surface-border);
+        border-left: 4px solid var(--accent);
+        border-radius: 12px;
+      }
+
+      .summary p {
+        margin: 0;
+      }
+
+      section {
+        margin: 0 0 34px;
+      }
+
+      h2 {
+        margin: 0 0 10px;
+        font-size: 22px;
+        line-height: 1.3;
+        text-wrap: balance;
+      }
+
+      h3 {
+        margin: 20px 0 6px;
+        font-size: 17px;
+        line-height: 1.4;
+      }
+
+      p {
+        margin: 0 0 12px;
+      }
+
+      ul {
+        margin: 0 0 12px;
+        padding-left: 1.3rem;
+      }
+
+      li {
+        margin: 0 0 7px;
+      }
+
+      li:last-child {
+        margin-bottom: 0;
+      }
+
+      strong {
+        color: #ffffff;
+      }
+
+      code {
+        padding: 1px 5px;
+        background: rgba(255, 255, 255, 0.08);
+        border-radius: 4px;
+        font-family: ui-monospace, SFMono-Regular, Consolas, "Liberation Mono", monospace;
+        font-size: 0.92em;
+        overflow-wrap: anywhere;
+      }
+
+      .callout {
+        margin: 16px 0;
+        padding: 14px 16px;
+        background: rgba(244, 201, 93, 0.1);
+        border: 1px solid rgba(244, 201, 93, 0.55);
+        border-radius: 10px;
+      }
+
+      .callout p {
+        margin: 0;
+      }
+
+      .contact {
+        padding: 18px;
+        background: var(--surface);
+        border: 1px solid var(--surface-border);
+        border-radius: 12px;
+      }
+
+      .contact p:last-child {
+        margin-bottom: 0;
+      }
+
+      .site-footer {
+        max-width: var(--max-width);
+        margin: 0 auto;
+        padding: 24px 16px 40px;
+        border-top: 1px solid var(--surface-border);
+        color: var(--muted);
+        font-size: 14px;
+      }
+
+      .site-footer p {
+        margin: 0 0 8px;
+      }
+
+      .site-footer p:last-child {
+        margin-bottom: 0;
+      }
+
+      @media (max-width: 600px) {
+        .site-header {
+          padding-top: 18px;
+        }
+
+        .page {
+          padding-top: 28px;
+        }
+
+        .site-header,
+        .page,
+        .site-footer {
+          padding-left: 16px;
+          padding-right: 16px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Lewati ke isi</a>
+
+    <header class="site-header">
+      <a class="brand" href="./index.html" aria-label="Virtual Lab Game — kembali ke aplikasi">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M6 3h12M10 3v5L4 19a2 2 0 0 0 1.7 3h12.6A2 2 0 0 0 20 19L14 8V3" />
+          <path d="M8.5 14h7" />
+        </svg>
+        <span>Virtual Lab Game</span>
+      </a>
+      <a class="back-link" href="./index.html">Kembali ke aplikasi</a>
+    </header>
+
+    <main id="main" class="page">
+      <p class="eyebrow">Kebijakan Privasi</p>
+      <h1>Data Anda di Virtual Lab Game</h1>
+      <p class="meta">Berlaku untuk situs Virtual Lab Game. Terakhir diperbarui: 10 Desember 2026.</p>
+
+      <div class="summary">
+        <p>
+          <strong>Ringkasan.</strong> Virtual Lab Game adalah simulasi praktikum kimia. Untuk menjalankan akun,
+          menyimpan laporan, dan melanjutkan progres, aplikasi memproses data akun, jawaban laporan, dan progres
+          belajar. Sebagian data disimpan di perangkat Anda dan sebagian di server Supabase. Data akun dan progres
+          disimpan sampai Anda meminta penghapusan melalui
+          <a href="mailto:arrafinur3@gmail.com">arrafinur3@gmail.com</a>.
+        </p>
+      </div>
+
+      <section aria-labelledby="data-diproses">
+        <h2 id="data-diproses">1. Data yang diproses</h2>
+
+        <h3>Data akun</h3>
+        <ul>
+          <li>
+            Alamat email dan ID akun. Jika Anda mendaftar dengan email dan kata sandi, kata sandi dikirim ke
+            Supabase Auth untuk autentikasi; aplikasi tidak menyimpannya sendiri.
+          </li>
+          <li>
+            Jika Anda masuk dengan Google, autentikasi dilakukan melalui proses login Google dan Supabase.
+          </li>
+        </ul>
+
+        <h3>Laporan praktikum</h3>
+        <ul>
+          <li>Topik praktikum, jawaban yang Anda isi, versi rubrik, nilai, dan umpan balik.</li>
+          <li>Riwayat revisi laporan serta data konflik isian bila versi lokal dan versi server berbeda.</li>
+        </ul>
+
+        <h3>Progres belajar</h3>
+        <ul>
+          <li>
+            Fakta penyelesaian eksperimen dan laporan, pencapaian, peristiwa XP, serta tampilan level dan XP yang
+            dihitung dari fakta tersebut.
+          </li>
+        </ul>
+
+        <h3>Data teknis sinkronisasi</h3>
+        <ul>
+          <li>
+            ID operasi, ID perangkat acak, data yang dikirim untuk sinkronisasi, dan hasil yang dikonfirmasi server.
+            Data ini dipakai untuk mencoba ulang pengiriman tanpa menggandakan peristiwa dan untuk menangani konflik.
+          </li>
+        </ul>
+
+        <h3>Preferensi dan konten offline</h3>
+        <ul>
+          <li>Pilihan bahasa antarmuka dan pengaturan meja laboratorium.</li>
+          <li>
+            Berkas situs yang disimpan di cache browser agar aplikasi dapat dibuka tanpa koneksi. Cache ini berisi
+            berkas situs, bukan data akun dari server.
+          </li>
+        </ul>
+      </section>
+
+      <section aria-labelledby="tujuan">
+        <h2 id="tujuan">2. Mengapa data diproses</h2>
+        <ul>
+          <li>Membuat akun, memverifikasi sesi, dan memungkinkan Anda masuk kembali.</li>
+          <li>Menyimpan laporan, menampilkan nilai dan umpan balik, serta membuka praktikum berikutnya.</li>
+          <li>Menyimpan progres dan memungkinkan sinkronisasi saat Anda menggunakan perangkat lain.</li>
+          <li>Menjaga perubahan tetap tersedia saat offline dan mencoba mengirimnya saat koneksi tersedia.</li>
+          <li>Menangani kegagalan pengiriman, pengulangan, dan konflik isian laporan.</li>
+        </ul>
+        <p>Kode aplikasi tidak menyertakan alat analitik atau iklan pihak ketiga.</p>
+      </section>
+
+      <section aria-labelledby="lokasi">
+        <h2 id="lokasi">3. Di mana data disimpan</h2>
+
+        <h3>Server Supabase</h3>
+        <p>
+          Akun serta laporan, nilai, progres, dan catatan sinkronisasi yang telah dikirim menggunakan Supabase.
+          Rancangan server membatasi akses data berdasarkan akun yang terautentikasi. Ketersediaan layanan dan
+          sinkronisasi bergantung pada konfigurasi dan koneksi.
+        </p>
+
+        <h3>Perangkat Anda</h3>
+        <p>
+          Laporan, progres, antrean perubahan, dan ID perangkat disimpan di IndexedDB dengan nama
+          <code>virtual-lab-offline</code>. Sesi login, pilihan bahasa, pengaturan meja, dan penanda progres lama
+          disimpan di penyimpanan lokal browser. Aplikasi tidak menambahkan enkripsi khusus pada data lokal;
+          perlindungannya bergantung pada browser dan keamanan perangkat Anda.
+        </p>
+
+        <h3>Hosting</h3>
+        <p>
+          Situs statis disajikan melalui GitHub Pages. GitHub Pages tidak menyimpan data akun atau laporan
+          aplikasi; data tersebut berada di Supabase. Penyedia hosting tetap dapat memproses data teknis permintaan
+          sesuai kebijakan privasinya sendiri.
+        </p>
+      </section>
+
+      <section aria-labelledby="perangkat-bersama">
+        <h2 id="perangkat-bersama">4. Perangkat bersama</h2>
+        <p>
+          Data lokal dipisahkan menurut akun, tetapi pemisahan ini bukan batas keamanan. Siapa pun yang memakai
+          profil browser yang sama berpotensi membuka data lokal yang tersimpan di perangkat tersebut.
+        </p>
+        <div class="callout">
+          <p>
+            <strong>Keluar dari akun tidak menghapus data lokal.</strong> Jika Anda memakai perangkat bersama,
+            gunakan profil browser terpisah atau hapus data situs setelah selesai. Menghapus data situs sebelum
+            sinkronisasi dapat menghilangkan perubahan yang belum tersinkronisasi.
+          </p>
+        </div>
+      </section>
+
+      <section aria-labelledby="sinkronisasi">
+        <h2 id="sinkronisasi">5. Sinkronisasi dan perubahan yang belum tersimpan di server</h2>
+        <p>
+          Aplikasi menyimpan perubahan di perangkat sebelum sinkronisasi. Saat online dengan sesi yang masih
+          valid, Anda dapat mencoba menyinkronkan progres dan mengirim laporan. Jika sinkronisasi gagal, perubahan
+          yang telah tersimpan lokal tetap tersedia untuk dicoba lagi; statusnya ditampilkan di antarmuka. Beberapa operasi laporan dapat diblokir sampai riwayat server
+          diperiksa, dan aplikasi tidak menghapus data lokal dalam keadaan tersebut.
+        </p>
+        <p>
+          Perubahan yang belum tersinkronisasi dapat hilang jika data situs dihapus, penyimpanan browser
+          dibersihkan, perangkat hilang atau rusak, atau browser menghapus data untuk menghemat ruang. Tidak ada
+          jaminan bahwa perubahan yang belum tersinkronisasi dapat dipulihkan.
+        </p>
+      </section>
+
+      <section aria-labelledby="keamanan">
+        <h2 id="keamanan">6. Akses dan keamanan</h2>
+        <p>
+          Mekanisme server dirancang membatasi akses berdasarkan akun dan memeriksa identitas sesi sebelum menyimpan
+          perubahan. Meskipun demikian, tidak ada sistem yang sepenuhnya aman. Lindungi kata sandi dan perangkat
+          Anda, dan keluar dari akun saat memakai komputer bersama.
+        </p>
+      </section>
+
+      <section aria-labelledby="pihak-ketiga">
+        <h2 id="pihak-ketiga">7. Layanan pihak ketiga</h2>
+        <p>Aplikasi memakai layanan berikut untuk menjalankan fitur yang dijelaskan di halaman ini:</p>
+        <ul>
+          <li>
+            <strong>Supabase</strong> untuk autentikasi dan penyimpanan data akun, laporan, serta progres.
+            <a href="https://supabase.com/privacy" target="_blank" rel="noopener noreferrer">Kebijakan privasi Supabase</a>.
+          </li>
+          <li>
+            <strong>Google</strong> hanya jika Anda memilih masuk dengan Google.
+            <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Kebijakan privasi Google</a>.
+          </li>
+          <li>
+            <strong>GitHub Pages</strong> untuk menyajikan berkas situs statis.
+            <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener noreferrer">Pernyataan privasi GitHub</a>.
+          </li>
+        </ul>
+        <p>
+          Perekaman video bersifat opsional. Jika Anda memakai tombol rekam, berkas video disimpan ke folder unduhan
+          perangkat dan tidak diunggah oleh aplikasi.
+        </p>
+      </section>
+
+      <section aria-labelledby="penyimpanan-penghapusan">
+        <h2 id="penyimpanan-penghapusan">8. Penyimpanan dan penghapusan data</h2>
+        <p>
+          Data akun dan progres di server disimpan sampai Anda meminta penghapusan. Anda dapat menggunakan
+          tombol hapus akun di aplikasi jika tersedia, atau menghubungi alamat dukungan di bawah.
+        </p>
+        <div class="contact">
+          <p>
+            <strong>Permintaan penghapusan.</strong> Hubungi
+            <a href="mailto:arrafinur3@gmail.com">arrafinur3@gmail.com</a> dari alamat email akun yang digunakan,
+            atau sebutkan alamat email akun tersebut dalam pesan Anda. Kami akan menindaklanjuti permintaan
+            penghapusan data akun dan data server terkait melalui alamat dukungan ini.
+          </p>
+          <p>
+            Halaman ini tidak menetapkan jangka waktu pemrosesan tertentu. Data lokal di perangkat tidak otomatis
+            terhapus saat Anda keluar dari akun atau saat data server dihapus. Untuk membersihkannya, hapus data
+            situs di setiap browser atau perangkat yang pernah Anda gunakan.
+          </p>
+          <p>
+            Tidak ada jaminan cadangan otomatis atau keberhasilan pemulihan data. Ketersediaan dan retensi cadangan
+            bergantung pada konfigurasi layanan yang digunakan.
+          </p>
+        </div>
+      </section>
+
+      <section aria-labelledby="perubahan">
+        <h2 id="perubahan">9. Perubahan halaman ini</h2>
+        <p>
+          Halaman ini dapat diperbarui jika cara aplikasi memproses data berubah. Tanggal di bagian atas halaman
+          menunjukkan pembaruan terakhir.
+        </p>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>Virtual Lab Game — simulasi pembelajaran, bukan pengganti praktikum laboratorium nyata.</p>
+      <p>
+        Pertanyaan atau permintaan penghapusan data:
+        <a href="mailto:arrafinur3@gmail.com">arrafinur3@gmail.com</a>
+      </p>
+    </footer>
+  </body>
+</html>
